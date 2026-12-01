@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/level-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/level_bot.zip)
 
 **Version:** 2.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Dark Studio` `Levels` `XP` `Leaderboard`
 
 ## 🚀 Setup
