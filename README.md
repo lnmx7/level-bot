@@ -2,7 +2,7 @@
 
 > A Discord levels bot: members earn XP from their messages (once a minute to stop spam) and level up with a congratulation message. /rank shows your level or another member's, and /top shows the top 10. Data is saved in levels.json, no database needed. Version 2 adds in-Discord settings (/setup), role rewards at chosen levels (/levelroles), admin tools (/xp), and a progress bar with your server rank in /rank.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/level-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/level_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/level-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/level_bot.zip)
 
 **Version:** 2.0.0  
 **Language:** JavaScript  
@@ -42,6 +42,6 @@ node index.js
 بوت ديسكورد نظام مستويات: كل عضو يكسب خبرة من رسائله (مرة كل دقيقة لمنع السبام) ويترقى مستوى مع رسالة تهنئة. أمر /rank يعرض مستواك أو مستوى عضو، و/top يعرض أعلى 10 أعضاء. البيانات تنحفظ في ملف levels.json ولا يحتاج قاعدة بيانات. النسخة 2 فيها إعدادات من داخل ديسكورد (/setup)، ورتب مكافآت عند مستويات معيّنة (/levelroles)، وأدوات إدارة (/xp)، وشريط تقدم وترتيب في /rank.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/level-bot/releases)
